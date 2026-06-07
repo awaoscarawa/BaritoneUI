@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+
+# Minecraft
+run/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary
+*.tmp
+*.bak
+*~
+
+# Java
+*.class
+*.jar
+!build/libs/*.jar

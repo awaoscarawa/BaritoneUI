@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "baritone-ui",
+  "version": "1.0.0",
+  "name": "Baritone UI",
+  "description": "为 Baritone 添加图形界面，支持自动寻路、自动挖掘、自动寻找、Goto、种子设置等功能",
+  "authors": ["YourName"],
+  "contact": {
+    "homepage": "https://github.com/yourname/baritone-ui",
+    "sources": "https://github.com/yourname/baritone-ui"
+  },
+  "license": "MIT",
+  "icon": "assets/baritone-ui/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.baritoneui.BaritoneUI"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric": "*",
+    "minecraft": "1.21.8"
+  },
+  "suggests": {
+    "fabric-api": "*",
+    "baritone": "*"
+  }
+}
